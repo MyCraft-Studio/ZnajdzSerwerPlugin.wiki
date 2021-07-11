@@ -8,3 +8,5 @@ Wtyczka jest bezpieczna, nie zawiera żadnych dodatkowych funkcji które mogłyb
  - Java 8 lub wyższa
  - Dostęp do FTP (musisz umieścić plik w katalogu `plugins`)
  - Spigot/Paperspigot/Tuinity w wersji 1.8 lub wyższej
+
+![ZnajdzSerwer.pl logo](https://znajdzserwer.pl/assets/imgs/logo.svg)
