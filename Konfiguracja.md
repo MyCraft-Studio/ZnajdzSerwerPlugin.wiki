@@ -31,12 +31,14 @@ messages:
   noPerm: "&cNie masz uprawnień do tej komendy!"
   #Treść podczas wystąpienia błędu, numer błędu pojawi się w konsoli
   connectError: "&cWystapił problem podczas wykonania zapytania. Skontaktuj się z adminem!"
-  #%time% wyświetli liczbę sekund, za jakie gracz może wywołać komendę
+  #%time% wyświetli liczbę sekund
   cooldownError: "&cMożesz wywołać komendę dopiero za %time% sekund"
-  #%date% wyświetli datę kiedy ponownie można dać lajka, format daty to rok-miesiąc-dzień godzina:minuta:sekunda
-  liked: "&cMożesz polubić ten serwer ponownie dopiero %date%"
-  #Treść gdy gracz da lajka poprawnie
-  success: "&aSerwer został polubiony! Otrzymałeś nagrodę!"
+  #Wiadomość, gdy gracz nie polubił serwera
+  noLiked: "&cNie polubiłeś jeszcze serwera! Wejdź na ZnajdzSerwer.pl i polub go!"
+  #%date% wyświetli datę kiedy można odebrać nagroda. Format to rok-miesiąc-dzień godzina:minuta:sekunda
+  liked: "&cMożesz odebrać nagrodę za polubienie serwera ponownie dopiero %date%"
+  #Treść gdy gracz da lajka poprawnie i odbierze nagrodę
+  success: "&aOtrzymałeś nagrodę za polubienie serwera!"
 ```
 
 # Plik data.yml
