@@ -1,0 +1,1 @@
+# ZnajdzSerwer.pl
