@@ -9,7 +9,7 @@
 
 ```yaml
 settings:
-  #Adres IP Twojego serwera na znajdzserwer.pl
+  #Adres IP Twojego serwera na ZnajdzSerwer.pl
   #Jeżeli będzie nieprawidłowy, nie będzie można odebrać nagród
   #Adres można łatwo znaleźć, po kliknięciu w swój serwer na liście serwerów, wyświetli się obok napisu "Adres IP"
   address: "example.com"
