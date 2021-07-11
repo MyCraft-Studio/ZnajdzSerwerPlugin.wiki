@@ -1,0 +1,47 @@
+# Konfiguracja pliku config.yml
+
+```yaml
+settings:
+  #Adres IP Twojego serwera na znajdzserwer.pl
+  #Jeżeli będzie nieprawidłowy, nie będzie można dodać polubień do serwera
+  #Adres można łatwo znaleźć, po kliknięciu w swój serwer na liście serwerów, wyświetli się obok napisu "Adres IP"
+  address: "example.com"
+  #Lista komend, jakie zostaną wykonane podczas dodawania polubienia (jeżeli będzie wszystko poprawnie)
+  #Zmienna %player% to nick gracza, który wywołał komendę
+  #Komendy wywołuje konsola
+  #Nie należy wpisywać komend z slashem (/)
+  rewardCommands:
+    - 'eco give %player% 200'
+    - 'bc %player% dał like serwerowi na znajdzserwer.pl!'
+  #Jak często można używać komendy?
+  #Chodzi o to, aby gracze nie spamili komendą
+  #Czas podawany w sekundach
+  #Aby ktoś nie musiał czekać, nadaj mu uprawnienie znajdzserwer.cooldown.bypass
+  cooldown: 30
+  #Jak często zapisywać dane do pliku?
+  #Jest to forma backupu w przypadku gdyby coś wywaliło serwer
+  #Czas podawany w sekundach
+  saveData: 600
+
+#Formatowanie kolorów za pomocą znaku &
+messages:
+  #Prefix pojawia się przed każdą wiadomością
+  prefix: "&7[&6&lZnajdzSerwer.pl&7] "
+  #Uprawnienie do wywołania komendy /dajlajka - znajdzserwer.use
+  noPerm: "&cNie masz uprawnień do tej komendy!"
+  #Treść podczas wystąpienia błędu, numer błędu pojawi się w konsoli
+  connectError: "&cWystapił problem podczas wykonania zapytania. Skontaktuj się z adminem!"
+  #%time% wyświetli liczbę sekund, za jakie gracz może wywołać komendę
+  cooldownError: "&cMożesz wywołać komendę dopiero za %time% sekund"
+  #%date% wyświetli datę kiedy ponownie można dać lajka, format daty to rok-miesiąc-dzień godzina:minuta:sekunda
+  liked: "&cMożesz polubić ten serwer ponownie dopiero %date%"
+  #Treść gdy gracz da lajka poprawnie
+  success: "&aSerwer został polubiony! Otrzymałeś nagrodę!"
+```
+
+# Plik data.yml
+
+Plik ten przechowuje informacje o czasie, kiedy ktoś ostatnio dał like serwerowi. Like można dawać co 24h, dlatego też plugin sam to sprawdza i gdy gracz nie może jeszcze tego zrobić, wyświetli mu komunikat z datą i godziną o której będzie mógł tego dokonać. 
+Nie edytuj tego pliku, ani nie usuwaj w trakcie działania serwera!
+
+Jeżeli gracz dał like na stronie serwera, to nie będzie mógł tego zrobić poprzez plugin. Wyświetli mu informacje o błędzie.
