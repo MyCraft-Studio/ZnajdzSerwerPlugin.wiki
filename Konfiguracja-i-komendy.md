@@ -1,3 +1,10 @@
+# Komendy i uprawnienia
+
+| Komenda | Aliasy | Uprawnienie | Opis |
+| --- | --- | --- | --- |
+| /znajdzserwer | /odbierzzalajka /znajdzserwerodbierz | znajdzserwer.use | Pozwala odebrać nagrodę za polubienie serwera |
+| | | znajdzserwer.cooldown.bypass | Pomija cooldown na powyższe komendy |
+
 # Konfiguracja pliku config.yml
 
 ```yaml
