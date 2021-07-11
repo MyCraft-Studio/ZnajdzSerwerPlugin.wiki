@@ -3,10 +3,10 @@
 ```yaml
 settings:
   #Adres IP Twojego serwera na znajdzserwer.pl
-  #Jeżeli będzie nieprawidłowy, nie będzie można dodać polubień do serwera
+  #Jeżeli będzie nieprawidłowy, nie będzie można odebrać nagród
   #Adres można łatwo znaleźć, po kliknięciu w swój serwer na liście serwerów, wyświetli się obok napisu "Adres IP"
   address: "example.com"
-  #Lista komend, jakie zostaną wykonane podczas dodawania polubienia (jeżeli będzie wszystko poprawnie)
+  #Lista komend, jakie zostaną wykonane podczas odbierania nagrody za polubienie (jeżeli będzie wszystko poprawnie)
   #Zmienna %player% to nick gracza, który wywołał komendę
   #Komendy wywołuje konsola
   #Nie należy wpisywać komend z slashem (/)
